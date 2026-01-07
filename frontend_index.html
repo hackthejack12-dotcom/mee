@@ -1,0 +1,37 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Attendance — Register / Check-in</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Attendance System — Register & Check-in</h1>
+
+  <section id="register">
+    <h2>Register</h2>
+    <input id="name" placeholder="Full name">
+    <input id="email" placeholder="Email">
+    <input id="phone" placeholder="Phone (optional)">
+    <input id="password" type="password" placeholder="Password">
+    <div>
+      <video id="video" autoplay playsinline width="320" height="240"></video>
+      <canvas id="canvas" width="320" height="240" style="display:none;"></canvas>
+    </div>
+    <button id="capture">Capture Face & Register</button>
+    <div id="registerStatus"></div>
+  </section>
+
+  <section id="attendance">
+    <h2>Check-in</h2>
+    <button id="startScanQR">Scan QR Code</button>
+    <div id="qrScanner"></div>
+    <button id="captureForFace">Capture Face for Check-in</button>
+    <div id="status"></div>
+  </section>
+
+  <script src="script.js"></script>
+  <!-- For QR scanning you can include a library such as html5-qrcode or jsQR -->
+  <!-- Example: <script src="https://unpkg.com/html5-qrcode"></script> -->
+</body>
+</html>
